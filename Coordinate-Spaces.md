@@ -1,1 +1,14 @@
 <img width="647" height="459" alt="image" src="https://github.com/user-attachments/assets/a4186b70-3471-41d4-8823-b64c3b1962b3" />
+
+
+## Animations
+
+At least on a ROT3S_POS3S encoded anim, and from the perspective of the above image:
+- A rotation of `0, 0, -z` rotates Clockwise about the Y axis
+- A rotation of `0, 0, +z` rotates CounterClockwise about the Y axis
+- A rotation of `0, -y, 0` rotates Clockwise about the Z axis
+- A rotation of `0, y, 0` rotates CounterClockwise about the Z axis
+- A rotation of `-x, 0, 0` rotates Clockwise about the X axis (Mario will be looking slightly upwards)
+- A rotation of `x, 0, 0` rotates CounterClockwise about the X axis (Mario will be looking slightly downwards)
+
+
