@@ -10,5 +10,7 @@ At least on a ROT3S_POS3S encoded anim, and from the perspective of the above im
 - A rotation of `0, y, 0` rotates CounterClockwise about the Z axis
 - A rotation of `-x, 0, 0` rotates Clockwise about the X axis (Mario will be looking slightly upwards)
 - A rotation of `x, 0, 0` rotates CounterClockwise about the X axis (Mario will be looking slightly downwards)
+- ---
+- Changing the position also exhibits a Y-Z coord swap, but the X axis is mirrored (a positive X transform will move Mario along `-x` on the above image)
 
 
