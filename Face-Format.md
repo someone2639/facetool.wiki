@@ -26,6 +26,8 @@ Here is a basic "Object" display list:
 
 Vertex and face data are stored kind of freeform, as a DataGroup pointer that is initialized with the same enum value as referenced by `SetNodeGroup` or `SetPlaneGroup`
 
+See [Coordinate Spaces](https://github.com/someone2639/facetool/wiki/Coordinate-Spaces) for how vertices are laid out in the scene compared to Blender's axes.
+
 ```
 // Somewhere global
 static struct GdVtxData arbitrary_vertices = { ARRAY_COUNT(vertex_data), 0x1, vertex_data }; // count of data, flag, data pointer
