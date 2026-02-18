@@ -1,3 +1,5 @@
+Using a custom export, we can see how the Blender axes map up in the face scene.
+
 <img width="647" height="459" alt="image" src="https://github.com/user-attachments/assets/a4186b70-3471-41d4-8823-b64c3b1962b3" />
 
 
