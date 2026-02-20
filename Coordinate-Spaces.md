@@ -1,3 +1,5 @@
+The face scene is set up with a camera at (0, 200, 2000), looking at (0, 200, 0), basically asserting that traveling in the +z direction should mean going towards the camera
+
 Using a custom export, we can see how the Blender axes map to the coordinates in the face scene.
 
 <img width="647" height="459" alt="image" src="https://github.com/user-attachments/assets/a4186b70-3471-41d4-8823-b64c3b1962b3" />
